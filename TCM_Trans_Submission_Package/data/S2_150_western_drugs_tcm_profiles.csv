@@ -1,0 +1,151 @@
+Global ID,Therapeutic Class,Class No.,Drug Name,Non-HADF (*),Most Similar TCM Herb(s),Nature,Flavor(s),Channel Entry,TCM Toxicity Note,Canonical SMILES
+1,Anticoagulants,1,Warfarin,No,Qin Pi,Cold,Bitter,"Liver, Heart",None,CC(=O)C(Cc1ccccc1)c1c(O)oc2ccccc2c1=O
+2,Anticoagulants,2,Acenocoumarol,Yes,Bi Han Cao,Cold,Bitter,Liver,None,CC(=O)CC(c1ccc([N+](=O)[O-])cc1)c1c(O)c2ccccc2oc1=O
+3,Anticoagulants,3,Anisindione,Yes,Liu Shu Pi,Cold,Bitter,"Heart, Liver",None,COc1ccc(C2C(=O)c3ccccc3C2=O)cc1
+4,Anticoagulants,4,Milvexian,Yes,Ma Qian Zi,Cold,Bitter,Liver,None,C[C@@H]1CCC[C@H](n2cnc(-c3cc(Cl)ccc3-n3cc(Cl)nn3)cc2=O)c2cc(ccn2)-c2c(cnn2C(F)F)NC1=O
+5,Anticoagulants,5,Rivaroxaban,No,Hai Zao,Cold,Bitter,Liver,None,O=C(NC[C@H]1CN(c2ccc(N3CCOCC3=O)cc2)C(=O)O1)c1ccc(Cl)s1
+6,Anticoagulants,6,Apixaban (Eliquis),No,Chang Shan,Cold,Bitter,Liver,Very toxic,COc1ccc(-n2nc(C(N)=O)c3c2C(=O)N(c2ccc(N4CCCCC4=O)cc2)CC3)cc1
+7,Anticoagulants,7,Dabigatran (Pradaxa),No,Gou Teng,Cold,Bitter,Liver,None,Cn1c(CNc2ccc(C(=N)N)cc2)nc2cc(C(=O)N(CCC(=O)O)c3ccccn3)ccc21
+8,Anticoagulants,8,Edoxaban,No,Tai Zi Shen,Cool,Bitter,"Liver, Lungs",None,CN1CCc2nc(C(=O)N[C@@H]3C[C@@H](C(=O)N(C)C)CC[C@@H]3NC(=O)C(=O)Nc3ccc(Cl)cn3)sc2C1
+9,Anticoagulants,9,Clopidogrel,No,Luobuma,Cold,Bitter,"Liver, Heart",None,COC(=O)[C@H](c1ccccc1Cl)N1CCc2sccc2C1
+10,Anticoagulants,10,Aspirin,No,Liu Bai Pi,Warm,Sour,"Liver, Spleen",None,CC(=O)Oc1ccccc1C(=O)O
+11,Anticoagulants,11,Dipyridamole,No,Shi Hu,Neutral,Bitter,Liver,None,OCCN(CCO)c1nc(N2CCCCC2)c2nc(N(CCO)CCO)nc(N3CCCCC3)c2n1
+12,Anticoagulants,12,Prasugrel,No,Luobuma,Cold,Bitter,Liver,None,CC(=O)Oc1cc2c(s1)CCN(C(C(=O)C1CC1)c1ccccc1F)C2
+13,Anticoagulants,13,Ticagrelor (Brilinta),No,Yu Mi,Cool,Bitter,Liver,None,CCCSc1nc(N[C@@H]2C[C@H]2c2ccc(F)c(F)c2)c2nnn([C@@H]3C[C@H](OCCO)[C@@H](O)[C@H]3O)c2n1
+14,Anticoagulants,14,Cilostazol,No,Hu Jiao,Warm,Pungent,"Liver, Spleen, Stomach",None,O=C1CCc2cc(OCCCCc3nnnn3C3CCCCC3)ccc2N1
+15,Anticoagulants,15,Tanogitran,Yes,Dan Shen,Cold,Bitter,"Liver, Heart",None,Cn1c(CNc2ccc(C(=N)N)cc2)nc2cc(C(C)(NCC(=O)O)C(=O)N3CCCC3)ccc21
+16,Anticoagulants,16,Argatroban,No,Zi Wan,Warm,Bitter,"Liver, Lungs",None,CC1CNc2c(cccc2S(=O)(=O)N[C@@H](CCCNC(=N)N)C(=O)N2CC[C@@H](C)C[C@@H]2C(=O)O)C1
+17,Anticoagulants,17,Asundexian,Yes,Ling Zhi,Neutral,Bitter,"Liver, Heart",None,CCC(C(=O)Nc1ccc(C(N)=O)c(F)c1)n1cc(OC)c(-c2cc(Cl)ccc2-n2cc(C(F)(F)F)nn2)cc1=O
+18,Anticoagulants,18,Tirofiban,Yes,Ma Huang,Warm,Bitter,Lungs,None,CCCCS(=O)(=O)N[C@@H](Cc1ccc(OCCCCC2CCNCC2)cc1)C(=O)O
+19,Anticoagulants,19,BMS-962212,Yes,Chou Wu Tong,Cold,Bitter,"Liver, Heart",Slightly toxic,CN1CCN(c2cccc3c2CCN(C(=O)/C=C/c2c(-n4cnnn4)ccc(Cl)c2F)[C@@H]3C(=O)Nc2ccc(C(=O)O)cc2)C(=O)C1
+20,Anticoagulants,20,Bevifibatide,Yes,Tai Zi Shen,Neutral,Bitter,"Liver, Spleen",None,NC(=O)[C@@H]1CSSCCC(=O)N[C@@H](CCCN=C(N)N)C(=O)NCC(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](Cc2c[nH]c3ccccc23)C(=O)N2CCC[C@H]2C(=O)N1
+21,Antihypertensives,1,Amlodipine,No,Juechuang,Cold,Salty,"Liver, Lungs",None,CCOC(=O)C1=C(COCCN)NC(C)=C(C(=O)OC)C1c1ccccc1Cl
+22,Antihypertensives,2,Nifedipine,No,Guan Mu Tong,Cold,"Bitter, Spicy","Heart, Lungs",Very toxic,COC(=O)C1=C(C)NC(C)=C(C(=O)OC)C1c1ccccc1[N+](=O)[O-]
+23,Antihypertensives,3,Felodipine ER,No,Guan Mu Tong,Cold,Bitter,Liver,Mildly toxic,CCOC(=O)C1=C(C)NC(C)=C(C(=O)OC)C1c1cccc(Cl)c1Cl
+24,Antihypertensives,4,Diltiazem,No,Yan Hu Suo,Warm,"Bitter, Pungent","Liver, Stomach",None,COc1ccc([C@@H]2Sc3ccccc3N(CCN(C)C)C(=O)[C@@H]2OC(C)=O)cc1
+25,Antihypertensives,5,Verapamil,No,Jiang Huang,Warm,"Pungent, Bitter","Liver, Spleen",None,COc1ccc(CCN(C)CCCC(C#N)(c2ccc(OC)c(OC)c2)C(C)C)cc1OC
+26,Antihypertensives,6,Lisinopril,No,Tai Zi Shen,Neutral,Bitter,"Liver, Lungs, Spleen",None,NCCCC[C@H](N[C@@H](CCc1ccccc1)C(=O)O)C(=O)N1CCC[C@H]1C(=O)O
+27,Antihypertensives,7,Ramipril,No,Dong Chong Xia Cao,Warm,"Bitter, Sweet","Liver, Lungs",None,CCOC(=O)[C@H](CCc1ccccc1)N[C@@H](C)C(=O)N1[C@H](C(=O)O)C[C@@H]2CCC[C@@H]21
+28,Antihypertensives,8,Enalapril,No,Tai Zi Shen,Cool,"Bitter, Sweet",Liver,None,CCOC(=O)[C@H](CCc1ccccc1)N[C@@H](C)C(=O)N1CCC[C@H]1C(=O)O
+29,Antihypertensives,9,Perindopril,No,Bai Bu,Warm,"Sweet, Bitter",Lungs,None,CCC[C@H](N[C@@H](C)C(=O)N1[C@H](C(=O)O)C[C@@H]2CCCC[C@@H]21)C(=O)OCC
+30,Antihypertensives,10,Captopril,No,Tai Zi Shen,Neutral,"Bitter, Sweet","Heart, Lungs, Spleen",None,C[C@H](CS)C(=O)N1CCC[C@H]1C(=O)O
+31,Antihypertensives,11,Losartan,No,Gou Wen,Warm,"Pungent, Bitter","Heart, Lungs, Large Intestine",Slightly toxic,CCCCc1nc(Cl)c(CO)n1Cc1ccc(-c2ccccc2-c2nnn[nH]2)cc1
+32,Antihypertensives,12,Valsartan,No,Xi Shu,Cold,Bitter,"Liver, Spleen, Stomach",None,CCCCC(=O)N(Cc1ccc(-c2ccccc2-c2nnn[nH]2)cc1)[C@H](C(=O)O)C(C)C
+33,Antihypertensives,13,Irbesartan,No,Hu Jiao,Hot,"Bitter, Pungent",Spleen,None,CCCCC1=NC2(CCCC2)C(=O)N1Cc1ccc(-c2ccccc2-c2nnn[nH]2)cc1
+34,Antihypertensives,14,Candesartan,No,Fangji,Cold,Bitter,Liver,Slightly toxic,CCOc1nc2cccc(C(=O)O)c2n1Cc1ccc(-c2ccccc2-c2nnn[nH]2)cc1
+35,Antihypertensives,15,Telmisartan,No,Gancao,Neutral,Sweet,"Spleen, Lung",None,CCCc1nc2c(C)cc(-c3nc4ccccc4n3C)cc2n1Cc1ccc(-c2ccccc2C(=O)O)cc1
+36,Antihypertensives,16,Metoprolol,No,Hua Jiao,Hot,Pungent,"Spleen, Stomach",None,COCCc1ccc(OCC(O)CNC(C)C)cc1
+37,Antihypertensives,17,Bisoprolol,No,Kava,Warm,Pungent,"Liver, Spleen",None,CC(C)NCC(O)COc1ccc(COCCOC(C)C)cc1
+38,Antihypertensives,18,Atenolol,No,Hua Jiao,Hot,Pungent,"Spleen, Stomach",None,CC(C)NCC(O)COc1ccc(CC(N)=O)cc1
+39,Antihypertensives,19,Carvedilol,No,Jiang Huang,Warm,Pungent,"Spleen, Liver",None,COc1ccccc1OCCNCC(O)COc1cccc2[nH]c3ccccc3c12
+40,Antihypertensives,20,Propranolol,No,Jiu Li Xiang,Warm,Pungent,"Spleen, Liver",None,CC(C)NCC(O)COc1cccc2ccccc12
+41,Antidiabetics,1,Metformin,No,Huang Lian,Cold,Bitter,Stomach,None,CN(C)C(=N)NC(=N)N
+42,Antidiabetics,2,Gliclazide,No,Chang Shan,Cold,"Bitter, Pungent","Liver, Lungs",Mildly toxic,Cc1ccc(S(=O)(=O)NC(=O)NN2CC3CCCC3C2)cc1
+43,Antidiabetics,3,Glimepiride,No,Tai Zi Shen,Warm,"Bitter, Sweet","Lungs, Spleen",None,CCC1=C(C)CN(C(=O)NCCc2ccc(S(=O)(=O)NC(=O)N[C@H]3CC[C@H](C)CC3)cc2)C1=O
+44,Antidiabetics,4,Glipizide,No,Lou Dou Cai,Neutral,"Bitter, Pungent","Liver, Heart",None,Cc1cnc(C(=O)NCCc2ccc(S(=O)(=O)NC(=O)NC3CCCCC3)cc2)cn1
+45,Antidiabetics,5,Glyburide,Yes,Pang Da Hai,Cold,Sweet,"Lungs, Large Intestine",None,COc1ccc(Cl)cc1C(=O)NCCc1ccc(S(=O)(=O)NC(=O)NC2CCCCC2)cc1
+46,Antidiabetics,6,Repaglinide,Yes,Shi Suan,Neutral,"Pungent, Sweet","Lungs, Stomach",None,CCOc1cc(CC(=O)N[C@@H](CC(C)C)c2ccccc2N2CCCCC2)ccc1C(=O)O
+47,Antidiabetics,7,Pioglitazone,No,Long Xue Jie,Neutral,"Pungent, Sweet",Lungs,None,CCc1ccc(CCOc2ccc(CC3SC(=O)NC3=O)cc2)nc1
+48,Antidiabetics,8,Acarbose,No,Sheng Di Huang,Cold,"Sweet, Bitter","Heart, Lungs",None,C[C@H]1O[C@H](O[C@H]2[C@H](O)[C@@H](O)[C@@H](O[C@H]3[C@H](O)[C@@H](O)C(O)O[C@@H]3CO)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1N[C@H]1C=C(CO)[C@@H](O)[C@H](O)[C@H]1O
+49,Antidiabetics,9,Sitagliptin (Januvia),No,Ma Chi Xian,Cold,"Sweet, Sour","Liver, Large Intestine",None,N[C@@H](CC(=O)N1CCn2c(nnc2C(F)(F)F)C1)Cc1cc(F)c(F)cc1F
+50,Antidiabetics,10,Linagliptin (Tradjenta),No,Xi Shu,Cold,Bitter,"Liver, Spleen",None,CC#CCn1c(N2CCC[C@@H](N)C2)nc2c1c(=O)n(Cc1nc(C)c3ccccc3n1)c(=O)n2C
+51,Antidiabetics,11,Empagliflozin (Jardiance),No,Ji Zhua Qi,Neutral,"Sweet, Bitter, Pungent","Heart, Liver",None,OC[C@H]1O[C@@H](c2ccc(Cl)c(Cc3ccc(O[C@H]4CCOC4)cc3)c2)[C@H](O)[C@@H](O)[C@@H]1O
+52,Antidiabetics,12,Dapagliflozin (Farxiga),No,Hu Zhuang,Cold,"Sweet, Bitter","Lungs, Gallbladder",None,CCOc1ccc(Cc2cc([C@@H]3O[C@H](CO)[C@@H](O)[C@H](O)[C@H]3O)ccc2Cl)cc1
+53,Antidiabetics,13,Canagliflozin,Yes,Ge Gen,Cold,"Sweet, Pungent","Lungs, Spleen, Stomach",None,Cc1ccc([C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)cc1Cc1ccc(-c2ccc(F)cc2)s1
+54,Antidiabetics,14,Semaglutide (Ozempic),No,"Quan Xie, Shui Zhi",Neutral,"Salty, Pungent",Liver,Mildly toxic,CC[C@H](C)[C@H](NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CCCCNC(=O)COCCOCCNC(=O)COCCOCCNC(=O)CC[C@@H](NC(=O)CCCCCCCCCCCCCCCCC(=O)O)C(=O)O)NC(=O)[C@H](C)NC(=O)[C@H](C)NC(=O)[C@H](CCC(N)=O)NC(=O)CNC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@H](CO)NC(=O)[C@H](CO)NC(=O)[C@@H](NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CO)NC(=O)[C@@H](NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@@H](NC(=O)CNC(=O)[C@H](CCC(=O)O)NC(=O)C(C)(C)NC(=O)[C@@H](N)Cc1cnc[nH]1)[C@@H](C)O)[C@@H](C)O)C(C)C)C(=O)N[C@@H](C)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](C(=O)N[C@@H](CCCNC(=N)N)C(=O)NCC(=O)N[C@@H](CCCNC(=N)N)C(=O)NCC(=O)O)C(C)C
+55,Antidiabetics,15,Liraglutide (Victoza),No,"Quan Xie, Sang Ji Sheng",Neutral,"Sweet, Pungent, Bitter","Liver, Kidneys",Very toxic,CCCCCCCCCCCCCCCC(=O)N[C@@H](CCC(=O)NCCCC[C@H](NC(=O)[C@H](C)NC(=O)[C@H](C)NC(=O)[C@H](CCC(N)=O)NC(=O)CNC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@H](CO)NC(=O)[C@H](CO)NC(=O)[C@@H](NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CO)NC(=O)[C@@H](NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@@H](NC(=O)CNC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](C)NC(=O)[C@@H](N)Cc1cnc[nH]1)[C@@H](C)O)[C@@H](C)O)C(C)C)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@H](C(=O)N[C@@H](C)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](C(=O)N[C@@H](CCCNC(=N)N)C(=O)NCC(=O)N[C@@H](CCCNC(=N)N)C(=O)NCC(=O)O)C(C)C)[C@@H](C)CC)C(=O)O
+56,Antidiabetics,16,Etoformin,Yes,Huang Lian,Cold,Bitter,"Stomach, Spleen, Kidney",None,CCCCN/C(=N\CC)NC(=N)N
+57,Antidiabetics,17,Exenatide (Byetta),No,"Quan Xie, Sang Ji Sheng, He Huan Pi",Neutral,"Sweet, Pungent, Bitter","Heart, Liver, Kidneys",Very toxic,CC[C@H](C)[C@H](NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@@H](NC(=O)[C@H](C)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CCSC)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CO)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CO)NC(=O)[C@@H](NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@@H](NC(=O)CNC(=O)[C@H](CCC(=O)O)NC(=O)CNC(=O)[C@@H](N)Cc1cnc[nH]1)[C@@H](C)O)[C@@H](C)O)C(C)C)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CC(N)=O)C(=O)NCC(=O)NCC(=O)N1CCC[C@H]1C(=O)N[C@@H](CO)C(=O)N[C@@H](CO)C(=O)NCC(=O)N[C@@H](C)C(=O)N1CCC[C@H]1C(=O)N1CCC[C@H]1C(=O)N1CCC[C@H]1C(=O)N[C@@H](CO)C(N)=O
+58,Antidiabetics,18,Vildagliptin,No,Ku Shen,Cold,Bitter,"Heart, Liver, Stomach",None,N#C[C@@H]1CCCN1C(=O)CNC12CC3CC(CC(O)(C3)C1)C2
+59,Antidiabetics,19,Anagliptin,Yes,Chang Shan,Cold,"Sweet, Bitter, Pungent","Liver, Spleen, Lungs",Very toxic,Cc1cc2ncc(C(=O)NCC(C)(C)NCC(=O)N3CCC[C@H]3C#N)cn2n1
+60,Antidiabetics,20,Acetohexamide,Yes,"Tai Zi Shen, Chang Shan",Neutral,"Sweet, Bitter",Lungs,Slightly toxic,CC(=O)c1ccc(S(=O)(=O)NC(=O)NC2CCCCC2)cc1
+61,Lipid-lowering agents,1,Atorvastatin,No,Yan Shan Jiang,Warm,"Bitter, Pungent","Lungs, Large Intestine, Spleen",None,CC(C)c1c(C(=O)Nc2ccccc2)c(-c2ccccc2)c(-c2ccc(F)cc2)n1CC[C@@H](O)C[C@@H](O)CC(=O)O
+62,Lipid-lowering agents,2,Rosuvastatin,No,"Pu Huang, Jue Ming Zi",Cool,"Sweet, Bitter","Liver, Spleen, Kidneys",None,CC(C)c1nc(N(C)S(C)(=O)=O)nc(-c2ccc(F)cc2)c1/C=C/[C@@H](O)C[C@@H](O)CC(=O)O
+63,Lipid-lowering agents,3,Simvastatin,No,Ashwagandha,No match,No match,No match,No TCM herb direct match,CCC(C)(C)C(=O)O[C@H]1C[C@@H](C)C=C2C=C[C@H](C)[C@H](CC[C@@H]3C[C@@H](O)CC(=O)O3)[C@H]21
+64,Lipid-lowering agents,4,Pravastatin,Yes,Ku Cai,Cold,Bitter,"Heart, Spleen, Stomach",Slightly toxic,CC[C@H](C)C(=O)O[C@H]1C[C@H](O)C=C2C=C[C@H](C)[C@H](CC[C@@H](O)C[C@@H](O)CC(=O)O)[C@H]21
+65,Lipid-lowering agents,5,Fluvastatin,Yes,Hou Po,Warm,"Bitter, Pungent","Spleen, Stomach",None,CC(C)n1c(/C=C/C(O)CC(O)CC(=O)O)c(-c2ccc(F)cc2)c2ccccc21
+66,Lipid-lowering agents,6,Lovastatin,Yes,"Bai Bu, Chan Su",Warm,"Sweet, Pungent","Lungs, Heart",Mildly toxic,CC[C@H](C)C(=O)O[C@H]1C[C@@H](C)C=C2C=C[C@H](C)[C@H](CC[C@@H]3C[C@@H](O)CC(=O)O3)[C@H]21
+67,Lipid-lowering agents,7,Pitavastatin,Yes,"Qian Cao, Hou Po",Cold,Bitter,"Spleen, Liver, Kidneys",None,O=C(O)C[C@H](O)C[C@H](O)/C=C/c1c(C2CC2)nc2ccccc2c1-c1ccc(F)cc1
+68,Lipid-lowering agents,8,Mevastatin,Yes,"Bai Bu, Huang Yao Zi, Chan Su",Cool,"Bitter, Pungent","Lungs, Liver, Heart",Very toxic,CC[C@H](C)C(=O)O[C@H]1CCC=C2C=C[C@H](C)[C@H](CC[C@@H]3C[C@@H](O)CC(=O)O3)[C@H]21
+69,Lipid-lowering agents,9,Cerivastatin,Yes,"Qi Ye Lian, Pu Huang",Warm,"Sweet, Pungent, Bitter","Liver, Heart",Slightly toxic,COCc1c(C(C)C)nc(C(C)C)c(/C=C/[C@@H](O)C[C@@H](O)CC(=O)O)c1-c1ccc(F)cc1
+70,Lipid-lowering agents,10,Bervastatin,Yes,"Jiang Huang, Hou Po",Warm,"Bitter, Pungent","Spleen, Liver",None,CCOC(=O)CC(O)CC(O)/C=C/C1=C(c2ccc(F)cc2)c2ccccc2OC12CCCC2
+71,Lipid-lowering agents,11,Fenofibrate,No,Ku Shen,Cold,Bitter,"Spleen, Liver, Stomach",None,CC(C)OC(=O)C(C)(C)Oc1ccc(C(=O)c2ccc(Cl)cc2)cc1
+72,Lipid-lowering agents,12,Gemfibrozil,No,"Sheng Jiang, Cang Zhu",Warm,"Bitter, Pungent","Spleen, Stomach",None,Cc1ccc(C)c(OCCCC(C)(C)C(=O)O)c1
+73,Lipid-lowering agents,13,Ezetimibe,No,"Gao Liang Jiang, Dan Shen",Hot,"Bitter, Pungent","Heart, Spleen, Stomach",None,O=C1[C@H](CC[C@H](O)c2ccc(F)cc2)[C@@H](c2ccc(O)cc2)N1c1ccc(F)cc1
+74,Lipid-lowering agents,14,Bezafibrate,Yes,Fu Zi,Hot,Pungent,"Heart, Kidneys, Spleen",Very toxic,CC(C)(Oc1ccc(CCNC(=O)c2ccc(Cl)cc2)cc1)C(=O)O
+75,Lipid-lowering agents,15,Laropiprant,Yes,Chang Shan,Cold,Bitter,"Liver, Spleen",Most toxic,O=c1ccccn1-c1ccc(N[C@H]2CC[C@H](Nc3ncc(OC(F)F)cn3)C2)nc1
+76,Antidepressants,1,Fluoxetine,No,Huang Qin,Cold,Bitter,"Lungs, Spleen, Kidneys, Small Intestine",None,CNCCC(Oc1ccc(C(F)(F)F)cc1)c1ccccc1
+77,Antidepressants,2,Sertraline,No,Mai Jiao,Neutral,"Sweet, Pungent, Slightly Bitter","Liver, Kidneys",Very toxic,CN[C@H]1CC[C@@H](c2ccc(Cl)c(Cl)c2)c2ccccc21
+78,Antidepressants,3,Paroxetine,No,"Bi Cheng Qie, Xi Xin",Warm,Pungent,"Heart, Spleen, Stomach, Kidneys",Slightly toxic,Fc1ccc([C@@H]2CCNC[C@H]2COc2ccc3c(c2)OCO3)cc1
+79,Antidepressants,4,Citalopram,No,"Fang Ji, Bai Zhi",Cool,"Bitter, Pungent","Lungs, Kidneys, Bladder",None,CN(C)CCCC1(c2ccc(F)cc2)OCc2cc(C#N)ccc21
+80,Antidepressants,5,Escitalopram,No,"Fang Ji, Bai Zhi",Cool,"Bitter, Pungent","Lungs, Kidneys, Bladder",None,CN(C)CCC[C@@]1(c2ccc(F)cc2)OCc2cc(C#N)ccc21
+81,Antidepressants,6,Fluvoxamine,No,"Hu Jiao, Bi Cheng Qie",Hot,Pungent,"Stomach, Kidneys, Large Intestine",Very toxic,COCCCC/C(=N\OCCN)c1ccc(C(F)(F)F)cc1
+82,Antidepressants,7,Vortioxetine,No,"Gou Wen, Hai Fou Shi",Cool,"Salty, Pungent","Lungs, Kidneys",Mildly toxic,Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1
+83,Antidepressants,8,Duloxetine,No,Huang Qin,Cold,Bitter,"Lungs, Spleen, Kidneys, Small Intestine",None,CNCC[C@H](Oc1cccc2ccccc12)c1cccs1
+84,Antidepressants,9,Venlafaxine,No,Sceletium tortuosum,No match,No match,No match,No TCM herb direct match,COc1ccc(C(CN(C)C)C2(O)CCCCC2)cc1
+85,Antidepressants,10,Desvenlafaxine,No,"Da Mai, Bu Gu Zhi",Warm,"Sweet, Bitter, Pungent","Stomach, Kidneys, Spleen",None,CN(C)CC(c1ccc(O)cc1)C1(O)CCCCC1
+86,Antidepressants,11,Mirtazapine,No,"Ying Su Qiao, Huang Lian",Neutral,"Bitter, Sour, Pungent","Lungs, Large Intestine, Kidneys",Slightly toxic,CN1CCN2c3ncccc3Cc3ccccc3C2C1
+87,Antidepressants,12,Bupropion,No,"Ma Huang, Hua Jiao",Warm,Pungent,"Lungs, Spleen, Stomach, Kidneys",None,CC(NC(C)(C)C)C(=O)c1cccc(Cl)c1
+88,Antidepressants,13,Trazodone,No,"Rou Dou Kou, Wu Zhu Yu",Hot,"Bitter, Pungent","Liver, Spleen, Kidneys",None,O=c1n(CCCN2CCN(c3cccc(Cl)c3)CC2)nc2ccccn12
+89,Antidepressants,14,Agomelatine,No,"Zhi Zi, Jiu Li Xiang",Cool,"Bitter, Pungent","Lungs, San Jiao, Kidneys",None,COc1ccc2cccc(CCNC(C)=O)c2c1
+90,Antidepressants,15,Tianeptine,Yes,"Lei Gong Teng, Chang Shan",Cold,"Bitter, Pungent","Liver, Kidneys",Mildly toxic,CN1c2ccccc2C(NCCCCCCC(=O)O)c2ccc(Cl)cc2S1(=O)=O
+91,NSAIDs,1,Ibuprofen,No,"Ba Jiao, Sheng Jiang",Warm,Pungent,"Liver, Kidneys, Spleen",None,CC(C)Cc1ccc(C(C)C(=O)O)cc1
+92,NSAIDs,2,Naproxen,No,Dang Gui,Warm,"Sweet, Pungent","Liver, Spleen, Heart",None,COc1ccc2cc([C@H](C)C(=O)O)ccc2c1
+93,NSAIDs,3,Diclofenac,No,"Huang Qin, Ku Mu",Cold,Bitter,"Lungs, Spleen, Gallbladder",Slightly toxic,O=C(O)Cc1ccccc1Nc1c(Cl)cccc1Cl
+94,NSAIDs,4,Indomethacin,No,"Chou Cao, Ku Shen",Cold,"Bitter, Pungent","Liver, Spleen, Heart",None,COc1ccc2c(c1)c(CC(=O)O)c(C)n2C(=O)c1ccc(Cl)cc1
+95,NSAIDs,5,Ketorolac,No,"Da Huang, Huang Qin",Cold,Bitter,"Liver, Spleen, Pericardium",Slightly toxic,O=C(c1ccccc1)c1ccc2n1CCC2C(=O)O
+96,NSAIDs,6,Piroxicam,No,"Wu Wei Zi, Wu Zhu Yu, Ban Lan Gen",Warm,"Bitter, Pungent","Heart, Spleen, Stomach",None,CN1C(C(=O)Nc2ccccn2)=C(O)c2ccccc2S1(=O)=O
+97,NSAIDs,7,Meloxicam,Yes,"Ku Mu, Qian Cao",Cold,Bitter,"Liver, Spleen",Slightly toxic,Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1
+98,NSAIDs,8,Celecoxib,No,"Suo Luo Shu, Huang Lian",Cool,"Sweet, Bitter, Bland","Liver, Spleen",Slightly toxic,Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1
+99,NSAIDs,9,Etoricoxib,No,"Huang Lian, Da Huang",Cold,"Bitter, Pungent","Liver, Gallbladder, Spleen",None,Cc1ccc(-c2ncc(Cl)cc2-c2ccc(S(C)(=O)=O)cc2)cn1
+100,NSAIDs,10,Parecoxib,No,"Huai Hua, Huang Qin",Cool,"Bitter, Pungent","Liver, Spleen, Large Intestine",None,CCC(=O)NS(=O)(=O)c1ccc(-c2c(-c3ccccc3)noc2C)cc1
+101,NSAIDs,11,Mefenamic Acid,No,Huang Pi,Warm,"Bitter, Pungent","Spleen, Stomach",None,Cc1cccc(Nc2ccccc2C(=O)O)c1C
+102,NSAIDs,12,Sulindac,No,"Gan Cao, Bu Gu Zhi",Warm,"Bitter, Pungent","Lungs, Kidneys, Spleen",None,CC1=C(CC(=O)O)c2cc(F)ccc2/C1=C\c1ccc([S+](C)[O-])cc1
+103,NSAIDs,13,Ketoprofen,Yes,"Huang Qin, Gan Cao",Cool,"Sweet, Bitter","Spleen, Lungs, Liver",None,CC(C(=O)O)c1cccc(C(=O)c2ccccc2)c1
+104,NSAIDs,14,Flurbiprofen,Yes,Gan Cao,Cool,"Sweet, Bitter","Spleen, Lungs",None,CC(C(=O)O)c1ccc(-c2ccccc2)c(F)c1
+105,NSAIDs,15,Tiaprofenic Acid,Yes,"Huang Qin, Da Huang",Cold,"Bitter, Pungent","Lungs, Liver, Spleen",None,CC(C(=O)O)c1ccc(C(=O)c2ccccc2)s1
+106,NSAIDs,16,Tenoxicam,Yes,"Wang Bu Liu Xing, Ma Dou Ling",Cool,Bitter,"Liver, Stomach",Most toxic,CN1C(C(=O)Nc2ccccn2)=C(O)c2sccc2S1(=O)=O
+107,NSAIDs,17,Lornoxicam,Yes,"Hong Hua, Qian Cao",Warm,Pungent,"Liver, Spleen, Heart",None,CN1C(C(=O)Nc2ccccn2)=C(O)c2sc(Cl)cc2S1(=O)=O
+108,NSAIDs,18,Nabumetone,Yes,"Bai Zhi, Qian Hu",Warm,Pungent,"Stomach, Spleen, Large Intestine",None,COc1ccc2cc(CCC(C)=O)ccc2c1
+109,NSAIDs,19,Acemetacin,Yes,Bai Qu Cai,Cool,"Bitter, Pungent","Lungs, Spleen, Large Intestine",Mildly toxic,COc1ccc2c(c1)c(CC(=O)OCC(=O)O)c(C)n2C(=O)c1ccc(Cl)cc1
+110,NSAIDs,20,Diflunisal,Yes,"Fu Pen Zi, Huang Pi",Warm,"Sweet, Sour, Pungent","Liver, Spleen, Kidneys",None,O=C(O)c1cc(-c2ccc(F)cc2F)ccc1O
+111,Beta-blockers,1,Bucindolol,Yes,"Fu Zi, She Xiang",Hot,"Sweet, Pungent","Spleen, Kidneys",Mildly toxic,CC(C)(Cc1c[nH]c2ccccc12)NCC(O)COc1ccccc1C#N
+112,Beta-blockers,2,Bevantolol,Yes,"Jiang Huang, Yi Zhi Ren",Warm,"Bitter, Pungent","Spleen, Kidneys",None,COc1ccc(CCNCC(O)COc2cccc(C)c2)cc1OC
+113,Beta-blockers,3,Penbutolol,Yes,"Wen Zhu Lan, Fang Ji",Neutral,Bitter,"Bladder, Lungs",Slightly toxic,CC(C)(C)NC[C@H](O)COc1ccccc1C1CCCC1
+114,Beta-blockers,4,Nebivolol,Yes,Bing Cheng Qie,Hot,Pungent,"Spleen, Liver, Kidneys, Bladder",None,OC(CNCC(O)C1CCc2cc(F)ccc2O1)C1CCc2cc(F)ccc2O1
+115,Beta-blockers,5,Esmolol,No,"Hua Jiao, Bai He",Warm,"Sweet, Pungent","Heart, Spleen, Lungs",None,COC(=O)CCc1ccc(OCC(O)CNC(C)C)cc1
+116,Beta-blockers,6,Oxprenolol,Yes,"Hua Jiao, Bai Zhi",Warm,Pungent,"Spleen, Kidneys, Stomach",None,C=CCOc1ccccc1OCC(O)CNC(C)C
+117,Beta-blockers,7,Carteolol,Yes,Qian Hu,Neutral,"Bitter, Pungent","Lungs, Spleen",None,CC(C)(C)NCC(O)COc1cccc2c1CCC(=O)N2
+118,Beta-blockers,8,Labetalol,Yes,Huo Ma Ren,Hot,"Sweet, Pungent","Spleen, Stomach",Mildly toxic,CC(CCc1ccccc1)NCC(O)c1ccc(O)c(C(N)=O)c1
+119,Beta-blockers,9,Nadolol,No,Chuan Xiong,Warm,Pungent,"Liver, Spleen, Gallbladder",None,CC(C)(C)NCC(O)COc1cccc2c1CC(O)C(O)C2
+120,Beta-blockers,10,Sotalol,Yes,Zhi Shi,Neutral,"Sour, Bitter, Pungent","Spleen, Stomach",None,CC(C)NCC(O)c1ccc(NS(C)(=O)=O)cc1
+121,Beta-blockers,11,Pindolol,Yes,"Jiu Li Xiang, Ji Gu Cao",Warm,"Bitter, Pungent","Liver, Spleen, Stomach",Slightly toxic,CC(C)NCC(O)COc1cccc2[nH]ccc12
+122,Beta-blockers,12,Timolol,No,"Shi Suan, Chang Xiong",Warm,"Sweet, Pungent","Lungs, Liver, Spleen",None,CC(C)(C)NC[C@H](O)COc1nsnc1N1CCOCC1
+123,Beta-blockers,13,Metipranolol,Yes,"Bai Zhi, Qin Pi",Neutral,"Bitter, Pungent","Lungs, Spleen",None,CC(=O)Oc1c(C)cc(OCC(O)CNC(C)C)c(C)c1C
+124,Beta-blockers,14,Acebutolol,Yes,"Hua Jiao, Bai He",Warm,"Sweet, Pungent","Heart, Spleen, Lungs",None,CCCC(=O)Nc1ccc(OCC(O)CNC(C)C)c(C(C)=O)c1
+125,Beta-blockers,15,Celiprolol,Yes,Wu Zhu Ru,Hot,"Bitter, Pungent","Liver, Spleen, Kidneys",Slightly toxic,CCN(CC)C(=O)Nc1ccc(OCC(O)CNC(C)(C)C)c(C(C)=O)c1
+126,Beta-blockers,16,Betaxolol,No,Sheng Jiang,Warm,Pungent,"Lungs, Spleen, Stomach",None,CC(C)NCC(O)COc1ccc(CCOCC2CC2)cc1
+127,Beta-blockers,17,Levobunolol,Yes,Qian Hu,Warm,"Bitter, Pungent","Lungs, Spleen",None,CC(C)(C)NC[C@H](O)COc1cccc2c1CCCC2=O
+128,Beta-blockers,18,Mepindolol,Yes,"Cun Jiao, Dong Chong Xia Cao",Warm,"Sweet, Pungent","Lungs, Kidneys, Spleen",None,Cc1cc2c(OCC(O)CNC(C)C)cccc2[nH]1
+129,Beta-blockers,19,Bopindolol,Yes,"Qian Hu, Wu Zhu Ru",Warm,"Bitter, Pungent","Lungs, Kidneys, Spleen",None,Cc1cc2c(OCC(CNC(C)(C)C)OC(=O)c3ccccc3)cccc2[nH]1
+130,Beta-blockers,20,Tertatolol,Yes,"Chuan Xiong, Jiu Li Xiang",Warm,Pungent,"Liver, Spleen, Lungs",None,CC(C)(C)NCC(O)COc1cccc2c1SCCC2
+131,Antibiotics,1,Amoxicillin,No,"Tian Ji Huang, Jin Yin Hua",Cold,"Bitter, Sweet","Liver, Gallbladder, Lungs, Large Intestine",None,CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](N)c3ccc(O)cc3)C(=O)N2[C@H]1C(=O)O
+132,Antibiotics,2,Penicillin G,No,Tian Ji Huang,Cool,"Bitter, Sweet","Liver, Gallbladder, Large Intestine",None,CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O
+133,Antibiotics,3,Cephalexin,No,Pang Da Hai,Cold,Sweet,"Lungs, Large Intestine",None,CC1=C(C(=O)O)N2C(=O)[C@@H](NC(=O)[C@H](N)c3ccccc3)[C@H]2SC1
+134,Antibiotics,4,Cefuroxime,No,"Tai Zi Shen, He Zi",Neutral,"Sweet, Bitter, Sour","Spleen, Lungs, Large Intestine",None,CO/N=C(\C(=O)N[C@@H]1C(=O)N2C(C(=O)O)=C(COC(N)=O)CS[C@H]12)c1ccco1
+135,Antibiotics,5,Ceftriaxone,No,Ren Shen,Neutral,"Sweet, Bitter","Spleen, Lungs",None,CO/N=C(\C(=O)N[C@@H]1C(=O)N2C(C(=O)O)=C(CSc3nc(=O)c(O)nn3C)CS[C@H]12)c1csc(N)n1
+136,Antibiotics,6,Ceftazidime,No,Jin Yin Hua,Cold,Sweet,"Lungs, Heart, Stomach",None,CC(C)(O/N=C(\C(=O)N[C@@H]1C(=O)N2C(C(=O)[O-])=C(C[n+]3ccccc3)CS[C@H]12)c1csc(N)n1)C(=O)O
+137,Antibiotics,7,Cefepime,No,Fan Mu Gua,Neutral,Sweet,"Spleen, Lungs, Stomach",None,CO/N=C(\C(=O)N[C@@H]1C(=O)N2C(C(=O)[O-])=C(C[N+]3(C)CCCC3)CS[C@H]12)c1csc(N)n1
+138,Antibiotics,8,Azithromycin,No,"Li Lu, Ren Shen",Cold,"Bitter, Sweet","Lungs, Liver",Very toxic,CC[C@H]1OC(=O)[C@H](C)[C@@H](O[C@H]2C[C@@](C)(OC)[C@@H](O)[C@H](C)O2)[C@H](C)[C@@H](O[C@@H]2O[C@H](C)C[C@H](N(C)C)[C@H]2O)[C@](C)(O)C[C@@H](C)CN(C)[C@H](C)[C@@H](O)[C@]1(C)O
+139,Antibiotics,9,Clarithromycin,No,"Li Lu, Ren Shen",Cold,"Bitter, Sweet","Lungs, Spleen, Liver",Very toxic,CC[C@H]1OC(=O)[C@H](C)[C@@H](O[C@H]2C[C@@](C)(OC)[C@@H](O)[C@H](C)O2)[C@H](C)[C@@H](O[C@@H]2O[C@H](C)C[C@H](N(C)C)[C@H]2O)[C@](C)(OC)C[C@@H](C)C(=O)[C@H](C)[C@@H](O)[C@]1(C)O
+140,Antibiotics,10,Erythromycin,No,"Li Lu, Ren Shen",Cold,"Bitter, Sweet","Lungs, Spleen, Liver",Very toxic,CC[C@H]1OC(=O)[C@H](C)[C@@H](O[C@H]2C[C@@](C)(OC)[C@@H](O)[C@H](C)O2)[C@H](C)[C@@H](O[C@@H]2O[C@H](C)C[C@H](N(C)C)[C@H]2O)[C@](C)(O)C[C@@H](C)C(=O)[C@H](C)[C@@H](O)[C@]1(C)O
+141,Antibiotics,11,Ciprofloxacin,No,Yi Yi Ren,Cool,"Sweet, Bland","Spleen, Stomach, Lungs",None,O=C(O)c1cn(C2CC2)c2cc(N3CCNCC3)c(F)cc2c1=O
+142,Antibiotics,12,Levofloxacin,No,Huang Lian,Cold,"Sweet, Bitter","Large Intestine, Lungs, Heart",None,C[C@H]1COc2c(N3CCN(C)CC3)c(F)cc3c(=O)c(C(=O)O)cn1c23
+143,Antibiotics,13,Moxifloxacin,No,"Yi Yi Ren, Ma Qian Zi",Cool,"Sweet, Bitter","Spleen, Liver, Lungs",Slightly toxic,COc1c(N2C[C@@H]3CCCN[C@@H]3C2)c(F)cc2c(=O)c(C(=O)O)cn(C3CC3)c12
+144,Antibiotics,14,Doxycycline,No,"Yi Yi Ren, Ma Qian Zi",Cool,"Sweet, Bitter","Spleen, Liver, Lungs",Slightly toxic,C[C@H]1c2cccc(O)c2C(=O)C2=C(O)[C@]3(O)C(=O)C(C(N)=O)=C(O)[C@@H](N(C)C)[C@@H]3[C@@H](O)[C@@H]21
+145,Antibiotics,15,Minocycline,No,"Yu Ye Jin Hua, Da Huang",Cool,"Sweet, Bland","Lungs, Pericardium, Stomach",None,CN(C)c1ccc(O)c2c1C[C@H]1C[C@H]3[C@H](N(C)C)C(=O)/C(=C(\N)O)C(=O)[C@@]3(O)C(=O)C1=C2O
+146,Antibiotics,16,Gentamicin C1,No,Sheng Di Huang,Cold,Sweet,"Heart, Lungs, Liver",None,CNCC1CCC(N)C(OC2C(N)CC(N)C(OC3OCC(C)(O)C(NC)C3O)C2O)O1
+147,Antibiotics,17,Metronidazole,No,"Bing Lang, Long Dan Cao",Neutral,"Bitter, Pungent","Stomach, Large Intestine, Lungs",None,Cc1ncc([N+](=O)[O-])n1CCO
+148,Antibiotics,18,Vancomycin,No,"Di Yu, Da Huang",Cold,"Bitter, Sweet","Liver, Stomach, Lungs",None,CN[C@H](CC(C)C)C(=O)N[C@H]1C(=O)N[C@@H](CC(N)=O)C(=O)N[C@H]2C(=O)N[C@H]3C(=O)N[C@H](C(=O)N[C@H](C(=O)O)c4cc(O)cc(O)c4-c4cc3ccc4O)[C@H](O)c3ccc(c(Cl)c3)Oc3cc2cc(c3O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O[C@H]2C[C@](C)(N)[C@H](O)[C@H](C)O2)Oc2ccc(cc2Cl)[C@H]1O
+149,Antibiotics,19,Clindamycin,No,"Chuan Lian Zi, Ku Cai",Cold,Bitter,"Heart, Spleen, Lungs",Slightly toxic,CCC[C@@H]1C[C@@H](C(=O)N[C@@H]([C@H]2O[C@H](SC)[C@H](O)[C@@H](O)[C@H]2O)[C@H](C)Cl)N(C)C1
+150,Antibiotics,20,Sulfamethoxazole,No,Ku Mu,Cold,Bitter,"Spleen, Lungs",Slightly toxic,Cc1cc(NS(=O)(=O)c2ccc(N)cc2)no1

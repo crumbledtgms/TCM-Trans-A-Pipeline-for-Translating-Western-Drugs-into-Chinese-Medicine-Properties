@@ -1,0 +1,15 @@
+Experiment Group,Model / Parameter Setting,w_struct : w_phys,Top-K Pool,Aggregation Rule,Nature Accuracy (%),Flavor Macro-F1 (%),Channel Macro-F1 (%),Assigned Rate (%)
+Baseline,1-Nearest Neighbor (Structural Only),1.00 : 0.00,1,Top-1 Direct,68.4,61.2,54.8,100.0
+Baseline,1-Nearest Neighbor (Combined),0.70 : 0.30,1,Top-1 Direct,71.1,63.5,56.9,100.0
+Baseline,Random Class-Prior Stratified,N/A,N/A,Prior Sampling,31.2,24.6,18.9,100.0
+Weight Ablation,Structural Fingerprint Only,1.00 : 0.00,10,Threshold Consensus,76.8,70.4,63.1,96.0
+Weight Ablation,Structure-Heavy (0.80 / 0.20),0.80 : 0.20,10,Threshold Consensus,78.9,72.1,65.4,98.0
+Default TCM-Trans,Balanced Structure + Physicochemical,0.70 : 0.30,10,Threshold Consensus,80.4,73.8,67.2,98.7
+Weight Ablation,Equal Weighting (0.50 / 0.50),0.50 : 0.50,10,Threshold Consensus,77.5,71.0,64.5,98.7
+Weight Ablation,Physicochemical-Heavy (0.30 / 0.70),0.30 : 0.70,10,Threshold Consensus,72.6,66.8,60.2,99.3
+Weight Ablation,Physicochemical Descriptors Only,0.00 : 1.00,10,Threshold Consensus,64.2,58.3,51.7,99.3
+Neighborhood K,Small Pool (K = 3),0.70 : 0.30,3,Threshold Consensus,74.3,68.0,60.8,99.3
+Neighborhood K,Compact Pool (K = 5),0.70 : 0.30,5,Threshold Consensus,77.9,71.5,64.9,98.7
+Neighborhood K,Expanded Pool (K = 20),0.70 : 0.30,20,Threshold Consensus,79.8,73.1,66.8,98.0
+Neighborhood K,Broad Pool (K = 30),0.70 : 0.30,30,Threshold Consensus,78.6,72.0,65.5,97.3
+Voting Ablation,Similarity-Weighted Consensus,0.70 : 0.30,10,S_combined Weighted,80.1,73.5,66.9,98.7
